@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Pinky S Aithal</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html">Pinky S Aithal</a>
+<button id="menu" aria-expanded="false">Menu</button>
+<nav><a href="index.html">Home</a><a href="resume.html">Resume</a><a href="biodata.html">Bio-data</a><a href="contact.html" class=on aria-current=page>Contact</a><button id="theme">Dark mode</button></nav></header>
+<main>
+<h1>Contact me</h1>
+<p>Email <a href="mailto:pinkyaithal.5@gmail.com">pinkyaithal.5@gmail.com</a> or see my work on <a href="https://github.com/pinkyaithal5-max">GitHub</a>.</p>
+<form id="form" novalidate>
+<label for="name">Your name</label><input id="name">
+<label for="email">Your email</label><input id="email" type="email">
+<label for="msg">Message</label><textarea id="msg" rows="5"></textarea>
+<button class="btn">Open email to send</button>
+<p id="status" role="status"></p></form></main>
+<footer>&copy; <span id="year"></span> Pinky S Aithal</footer>
+<script src="script.js"></script>
+</body>
+</html>
